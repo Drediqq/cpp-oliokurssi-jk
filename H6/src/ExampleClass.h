@@ -7,7 +7,7 @@ class ExampleClass: public QObject
 {
     Q_OBJECT
 
-private:
+private slots:
     void sayHelloSlot();
 
 public:
