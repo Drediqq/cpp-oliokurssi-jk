@@ -1,0 +1,5 @@
+#pragma once
+
+#define POPULATION 5652881
+#define PLANE_EMISSIONS 0.13
+#define TRAIN_EMISSIONS 0.02
